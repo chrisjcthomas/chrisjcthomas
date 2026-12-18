@@ -46,11 +46,11 @@ I'm Christopher Thomas, a developer from Jamaica who enjoys building practical s
 
 ## Community & Discussions
 
-- [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form/discussions/13065#discussioncomment-20297619)
-- [trpc/trpc](https://github.com/trpc/trpc/discussions/6858#discussioncomment-20297621)
-- [pmndrs/zustand](https://github.com/pmndrs/zustand/discussions/2812#discussioncomment-20297625)
-- [rollup/rollup](https://github.com/rollup/rollup/discussions/5935#discussioncomment-20297630)
-- [webpack/webpack](https://github.com/webpack/webpack/discussions/15185#discussioncomment-20297631)
+- [pmndrs/zustand](https://github.com/pmndrs/zustand/discussions/2786#discussioncomment-20501286)
+- [solidjs/solid](https://github.com/solidjs/solid/discussions/1442#discussioncomment-20501288)
+- [TanStack/query](https://github.com/TanStack/query/discussions/9891#discussioncomment-20501292)
+- [trpc/trpc](https://github.com/trpc/trpc/discussions/2554#discussioncomment-20501297)
+- [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss/discussions/2581#discussioncomment-20501300)
 
 <br/>
 ## GitHub Activity
